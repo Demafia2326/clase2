@@ -41,7 +41,7 @@ class TestCalculadora {
 	
 	@Test
 	void testResta() {
-		int valorEsperado = -1;
+		int valorEsperado = 1;
 		int valorReal = Calculadora.resta(1, 2);
 		assertEquals(valorEsperado, valorReal);
 	}
@@ -55,8 +55,8 @@ class TestCalculadora {
 	
 	@Test
 	void testDivision() {
-		int valorEsperado = 2;
-		int valorReal = Calculadora.division(4, 2);
+		int valorEsperado = 3;
+		int valorReal = Calculadora.division(2, 2);
 		assertEquals(valorEsperado, valorReal);
 	}
 
